@@ -43,4 +43,6 @@ This shows the installed versions for Node, NPM, Ionic and Git Shell with follow
 
 `sudo apt-get install -y nodejs` - installs node js and npm
 
+`sudo npm install -g ionic` - to install ionic (as a global npm package)
+
 `sudo apt-get install git`
